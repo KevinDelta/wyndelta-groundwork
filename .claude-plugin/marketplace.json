@@ -1,0 +1,16 @@
+{
+  "name": "wyndelta",
+  "description": "WynDelta's free Claude plugins for small-business back-office work.",
+  "owner": {
+    "name": "WynDelta",
+    "email": "info@wyndelta.com",
+    "url": "https://wyndelta.com"
+  },
+  "plugins": [
+    {
+      "name": "wyndelta-groundwork",
+      "source": "./",
+      "description": "WynDelta Groundwork. Check my supplier bills against what I ordered and what actually arrived. Check new clients' paperwork and chase what they still owe me. Sort my overdue invoices: who's waiting on a fix and who's just late. Follow up on my quotes and proposals until each one is a yes or a no. It reads, checks and drafts, then stops for you. Sends, posts and pays nothing."
+    }
+  ]
+}

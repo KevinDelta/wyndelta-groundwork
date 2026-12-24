@@ -1,0 +1,22 @@
+{
+  "name": "wyndelta-groundwork",
+  "version": "1.0.0",
+  "description": "WynDelta Groundwork. Check my supplier bills against what I ordered and what actually arrived. Check new clients' paperwork and chase what they still owe me. Sort my overdue invoices: who's waiting on a fix and who's just late. Follow up on my quotes and proposals until each one is a yes or a no. It reads, checks and drafts, then stops for you. Sends, posts and pays nothing.",
+  "author": {
+    "name": "WynDelta",
+    "email": "info@wyndelta.com",
+    "url": "https://wyndelta.com"
+  },
+  "homepage": "https://wyndelta.com",
+  "repository": "https://github.com/KevinDelta/wyndelta-groundwork",
+  "license": "Apache-2.0",
+  "keywords": [
+    "small business",
+    "bookkeeping",
+    "supplier bills",
+    "accounts receivable",
+    "follow-up",
+    "new clients",
+    "quotes"
+  ]
+}

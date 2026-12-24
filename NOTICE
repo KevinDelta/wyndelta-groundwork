@@ -1,0 +1,19 @@
+WynDelta Groundwork
+Copyright 2026 WynDelta
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Two skills adapt judgment from Anthropic's Small Business plugin
+(https://github.com/anthropics/knowledge-work-plugins, small-business/, commit
+b4c9a4e1de4b42868b74a6fe30ac766f64e43a3e), licensed under the Apache License,
+Version 2.0:
+
+- skills/open-quotes adapts the speed-to-lead and lead-triage skills: what makes
+  a reply fast and useful, and what to hold for a person.
+- skills/overdue-invoices adapts the invoice-chase skill: matching the
+  reminder's tone to the customer's history, and splitting customers waiting
+  on a fix from the plain late.
+
+These are modified works, not the originals. The changes: rewritten as
+Groundwork skills, cut to the judgment, every send, payment link and connector
+removed, and the holds for a person added.
