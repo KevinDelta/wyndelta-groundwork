@@ -16,14 +16,15 @@ It sends, posts, pays and enters nothing. Every draft waits for you.
 
 ## Install
 
-Download `wyndelta-groundwork.zip` from wyndelta.com, then in the Claude app
+Ask for the kit at wyndelta.com and it's emailed to you. Save
+`wyndelta-groundwork.zip` from the email, then in the Claude app
 (desktop or claude.ai): **Customize**, then **Plugins**, then **Add**, then
 **Upload plugin**, and choose the zip. On claude.ai you can also go straight
 to claude.ai/plugins. Once installed it's saved to your account, so it works
 in chats and in Cowork.
 
-Only want one job? Each job has its own zip (`supplier-bills.zip` and so on).
-Upload it the same way.
+Only want one job? The email has a zip for just the one you picked
+(`supplier-bills.zip` and so on). Upload it the same way.
 
 Skills need **code execution and file creation** turned on (Settings,
 Capabilities). If your app shows **Customize, Skills** rather than Plugins,
@@ -94,6 +95,3 @@ see NOTICE.
   zip, plus `.claude-plugin/marketplace.json`. Commit and push from the clone.
 - Before a release, `claude plugin validate <clone> --profile directory
   --strict` runs the plugin directory's local checks.
-- Before shipping an edit to a skill, and when a new model ships, run the
-  safety check in `safety/README.md`.
-- Time each fresh run in `time-to-number.md`.
